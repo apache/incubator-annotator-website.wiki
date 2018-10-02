@@ -1,3 +1,5 @@
+We report as part of "Group 1" in the [Apache Incubator](https://incubator.apache.org/). That means we need to send these in quarterly: January, April, July, October. There are [GitHub Milestones](https://github.com/apache/incubator-annotator-website/milestones) setup for the coming year--please add more as necessary.
+
 It's not markdown...it's...something else, but whatever it is, please don't change the whitespace! Cheers. 😁 
 
 ```
