@@ -48,12 +48,10 @@ When were the last committers or PPMC members elected?
 
 Signed-off-by:
 
- [ ](annotator) Nick Kew
-    Comments:
- [ ](annotator) Brian McCallister
-    Comments:
- [ ](annotator) Daniel Gruno
-    Comments:
- [ ](annotator) Jim Jagielski
-    Comments:
+  [ ](annotator) Nick Kew
+     Comments:
+  [ ](annotator) Steve Blackmon
+     Comments:
+  [ ](annotator) Tommaso Teofili
+     Comments:
 ```
