@@ -1,57 +1,65 @@
-We report as part of "Group 1" in the [Apache Incubator](https://incubator.apache.org/). That means we need to send these in quarterly: January, April, July, October. There are [GitHub Milestones](https://github.com/apache/incubator-annotator-website/milestones) setup for the coming year--please add more as necessary.
+[Apache Incubator](https://incubator.apache.org/) [Board Reports](https://cwiki.apache.org/confluence/display/INCUBATOR/#Home-BoardReports) are due to be posted *quarterly* on the Incubator's Confluence site. Apache Annotator is part of "Group 1": **January, April, July, October**.
 
-It's not markdown...it's...something else, but whatever it is, please don't change the whitespace! Cheers. 😁 
+There are [GitHub Milestones](https://github.com/apache/incubator-annotator-website/milestones) setup for the coming year (please add more milestones as necessary!).
 
-```
-Annotator provides annotation enabling code for browsers, servers, and humans.
+The content below is in Markdown format and can be used as a template for future board reports:
+
+--------------------
+## Annotator
+
+Annotator provides annotation enabling code for browsers, servers, and
+humans.
 
 Annotator has been incubating since 2016-08-30.
 
-Three most important issues to address in the move towards graduation:
+### Three most important unfinished issues to address before graduating:
 
- 1. Release initial versions
- 2. Add active contributors
- 3. Demonstrate good governance through voting on process improvements.
+  1. Release initial versions
+  2. Add active contributors
+  3. Demonstrate good governance through voting on process improvements.
 
-Any issues that the Incubator PMC (IPMC) or ASF Board wish/need to be
-aware of?
+### Are there any issues that the IPMC or ASF Board need to be aware of?
 
- ...replace with answer...
+  ...
 
+### How has the community developed since the last report?
 
-How has the community developed since the last report?
+  ...
 
- ...replace with answer...
+### How has the project developed since the last report?
 
+  ...
 
-How has the project developed since the last report?
-
- ...replace with answer...
-
-
-How would you assess the podling's maturity?
+### How would you assess the podling's maturity?
 Please feel free to add your own commentary.
 
- [ ] Initial setup
- [ ] Working towards first release
- [ ] Community building
- [ ] Nearing graduation
- [ ] Other:
+  - [ ] Initial setup
+  - [ ] Working towards first release
+  - [ ] Community building
+  - [ ] Nearing graduation
+  - [ ] Other:
 
-Date of last release:
+### Date of last release:
 
- ...replace with answer...
+  ...
 
-When were the last committers or PPMC members elected?
+### When were the last committers or PPMC members elected?
 
- ...replace with answer...
+  ...
 
-Signed-off-by:
+### Have your mentors been helpful and responsive?
 
-  [ ](annotator) Nick Kew
-     Comments:
-  [ ](annotator) Steve Blackmon
-     Comments:
-  [ ](annotator) Tommaso Teofili
-     Comments:
-```
+  ...
+
+### Signed-off-by:
+
+  - [ ] (annotator) Nick Kew  
+     Comments:  
+  - [ ] (annotator) Steve Blackmon  
+     Comments:  
+  - [ ] (annotator) Tommaso Teofili  
+     Comments:  
+
+### IPMC/Shepherd notes:
+
+--------------------
